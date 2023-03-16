@@ -215,7 +215,7 @@ function Sidebar({
                 }}
               </SidebarLinkGroup>
               {/* E-Commerce */}
-              <SidebarLinkGroup activecondition={pathname.includes('ecommerce')}>
+              {/* <SidebarLinkGroup activecondition={pathname.includes('ecommerce')}>
                 {(handleClick, open) => {
                   return (
                     <React.Fragment>
@@ -249,7 +249,7 @@ function Sidebar({
                               E-Commerce
                             </span>
                           </div>
-                          {/* Icon */}
+                          
                           <div className="flex shrink-0 ml-2">
                             <svg
                               className={`w-3 h-3 shrink-0 ml-1 fill-current text-slate-400 ${open && 'rotate-180'}`}
@@ -397,7 +397,7 @@ function Sidebar({
                     </React.Fragment>
                   );
                 }}
-              </SidebarLinkGroup>
+              </SidebarLinkGroup> */}
               {/* Community */}
               <SidebarLinkGroup activecondition={pathname.includes('community')}>
                 {(handleClick, open) => {
@@ -481,7 +481,7 @@ function Sidebar({
                               </span>
                             </NavLink>
                           </li>
-                          <li className="mb-1 last:mb-0">
+                          {/* <li className="mb-1 last:mb-0">
                             <NavLink
                               end
                               to="/community/feed"
@@ -493,7 +493,7 @@ function Sidebar({
                                 Feed
                               </span>
                             </NavLink>
-                          </li>
+                          </li> */}
                           <li className="mb-1 last:mb-0">
                             <NavLink
                               end
@@ -520,7 +520,7 @@ function Sidebar({
                               </span>
                             </NavLink>
                           </li>
-                          <li className="mb-1 last:mb-0">
+                          {/* <li className="mb-1 last:mb-0">
                             <NavLink
                               end
                               to="/community/meetups"
@@ -532,8 +532,8 @@ function Sidebar({
                                 Meetups
                               </span>
                             </NavLink>
-                          </li>
-                          <li className="mb-1 last:mb-0">
+                          </li> */}
+                          {/* <li className="mb-1 last:mb-0">
                             <NavLink
                               end
                               to="/community/meetups-post"
@@ -545,7 +545,7 @@ function Sidebar({
                                 Meetups - Post
                               </span>
                             </NavLink>
-                          </li>
+                          </li> */}
                         </ul>
                       </div>
                     </React.Fragment>
@@ -553,7 +553,7 @@ function Sidebar({
                 }}
               </SidebarLinkGroup>
               {/* Finance */}
-              <SidebarLinkGroup activecondition={pathname.includes('finance')}>
+              {/* <SidebarLinkGroup activecondition={pathname.includes('finance')}>
                 {(handleClick, open) => {
                   return (
                     <React.Fragment>
@@ -587,7 +587,7 @@ function Sidebar({
                               Finance
                             </span>
                           </div>
-                          {/* Icon */}
+                          
                           <div className="flex shrink-0 ml-2">
                             <svg
                               className={`w-3 h-3 shrink-0 ml-1 fill-current text-slate-400 ${open && 'rotate-180'}`}
@@ -644,9 +644,9 @@ function Sidebar({
                     </React.Fragment>
                   );
                 }}
-              </SidebarLinkGroup>
+              </SidebarLinkGroup> */}
               {/* Job Board */}
-              <SidebarLinkGroup activecondition={pathname.includes('job')}>
+              {/* <SidebarLinkGroup activecondition={pathname.includes('job')}>
                 {(handleClick, open) => {
                   return (
                     <React.Fragment>
@@ -680,7 +680,7 @@ function Sidebar({
                               Job Board
                             </span>
                           </div>
-                          {/* Icon */}
+                          
                           <div className="flex shrink-0 ml-2">
                             <svg
                               className={`w-3 h-3 shrink-0 ml-1 fill-current text-slate-400 ${open && 'rotate-180'}`}
@@ -737,9 +737,9 @@ function Sidebar({
                     </React.Fragment>
                   );
                 }}
-              </SidebarLinkGroup>
+              </SidebarLinkGroup> */}
               {/* Tasks */}
-              <SidebarLinkGroup activecondition={pathname.includes('tasks')}>
+              {/* <SidebarLinkGroup activecondition={pathname.includes('tasks')}>
                 {(handleClick, open) => {
                   return (
                     <React.Fragment>
@@ -770,7 +770,7 @@ function Sidebar({
                               Tasks
                             </span>
                           </div>
-                          {/* Icon */}
+                         
                           <div className="flex shrink-0 ml-2">
                             <svg
                               className={`w-3 h-3 shrink-0 ml-1 fill-current text-slate-400 ${open && 'rotate-180'}`}
@@ -814,7 +814,7 @@ function Sidebar({
                     </React.Fragment>
                   );
                 }}
-              </SidebarLinkGroup>
+              </SidebarLinkGroup> */}
               {/* Messages */}
               <li className={`px-3 py-2 rounded-sm mb-0.5 last:mb-0 ${pathname.includes('messages') && 'bg-slate-900'}`}>
                 <NavLink
@@ -895,7 +895,7 @@ function Sidebar({
                 </NavLink>
               </li>
               {/* Campaigns */}
-              <li className={`px-3 py-2 rounded-sm mb-0.5 last:mb-0 ${pathname.includes('campaigns') && 'bg-slate-900'}`}>
+              {/* <li className={`px-3 py-2 rounded-sm mb-0.5 last:mb-0 ${pathname.includes('campaigns') && 'bg-slate-900'}`}>
                 <NavLink
                   end
                   to="/campaigns"
@@ -919,7 +919,7 @@ function Sidebar({
                     </span>
                   </div>
                 </NavLink>
-              </li>
+              </li> */}
               {/* Settings */}
               <SidebarLinkGroup activecondition={pathname.includes('settings')}>
                 {(handleClick, open) => {
@@ -1057,7 +1057,7 @@ function Sidebar({
                 }}
               </SidebarLinkGroup>
               {/* Utility */}
-              <SidebarLinkGroup activecondition={pathname.includes('utility')}>
+              {/* <SidebarLinkGroup activecondition={pathname.includes('utility')}>
                 {(handleClick, open) => {
                   return (
                     <React.Fragment>
@@ -1103,7 +1103,7 @@ function Sidebar({
                               Utility
                             </span>
                           </div>
-                          {/* Icon */}
+                         
                           <div className="flex shrink-0 ml-2">
                             <svg
                               className={`w-3 h-3 shrink-0 ml-1 fill-current text-slate-400 ${open && 'rotate-180'}`}
@@ -1199,7 +1199,7 @@ function Sidebar({
                     </React.Fragment>
                   );
                 }}
-              </SidebarLinkGroup>
+              </SidebarLinkGroup>*/}
             </ul>
           </div>
           {/* More group */}
@@ -1351,7 +1351,7 @@ function Sidebar({
                 }}
               </SidebarLinkGroup>
               {/* Components */}
-              <SidebarLinkGroup activecondition={pathname.includes('component')}>
+              {/* <SidebarLinkGroup activecondition={pathname.includes('component')}>
                 {(handleClick, open) => {
                   return (
                     <React.Fragment>
@@ -1385,7 +1385,7 @@ function Sidebar({
                               Components
                             </span>
                           </div>
-                          {/* Icon */}
+                          
                           <div className="flex shrink-0 ml-2">
                             <svg
                               className={`w-3 h-3 shrink-0 ml-1 fill-current text-slate-400 ${open && 'rotate-180'}`}
@@ -1572,7 +1572,7 @@ function Sidebar({
                     </React.Fragment>
                   );
                 }}
-              </SidebarLinkGroup>
+              </SidebarLinkGroup> */}
             </ul>
           </div>
         </div>
