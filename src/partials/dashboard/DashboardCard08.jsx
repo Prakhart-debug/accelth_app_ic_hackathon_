@@ -83,7 +83,7 @@ function DashboardCard08() {
       </header>
       {/* Chart built with Chart.js 3 */}
       {/* Change the height attribute to adjust the chart height */}
-      <LineChart data={chartData} width={595} height={248} />
+      {/* <LineChart data={chartData} width={595} height={248} /> */}
     </div>
   );
 }

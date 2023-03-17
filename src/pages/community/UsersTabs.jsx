@@ -7,17 +7,7 @@ import UsersTabsCard from '../../partials/community/UsersTabsCard';
 import PaginationNumeric from '../../components/PaginationNumeric';
 
 import Image01 from '../../images/user-64-01.jpg';
-import Image02 from '../../images/user-64-02.jpg';
-import Image03 from '../../images/user-64-03.jpg';
-import Image04 from '../../images/user-64-04.jpg';
-import Image05 from '../../images/user-64-05.jpg';
-import Image06 from '../../images/user-64-06.jpg';
-import Image07 from '../../images/user-64-07.jpg';
-import Image08 from '../../images/user-64-08.jpg';
-import Image09 from '../../images/user-64-09.jpg';
-import Image10 from '../../images/user-64-10.jpg';
-import Image11 from '../../images/user-64-11.jpg';
-import Image12 from '../../images/user-64-12.jpg';
+
 
 function UsersTabs() {
 
@@ -32,90 +22,58 @@ function UsersTabs() {
     },
     {
       id: 1,
-      name: 'Ivan Mesaros',
-      image: Image02,
+      name: 'Dominik McNeail',
+      image: Image01,
       link: '#0',
-      location: '🇫🇷',
+      location: '🇮🇹',
       content: 'Fitness Fanatic, Design Enthusiast, Mentor, Meetup Organizer & PHP Lover.',
     },
     {
       id: 2,
-      name: 'Tisha Yanchev',
-      image: Image03,
+      name: 'Dominik McNeail',
+      image: Image01,
       link: '#0',
-      location: '🇩🇪',
+      location: '🇮🇹',
       content: 'Fitness Fanatic, Design Enthusiast, Mentor, Meetup Organizer & PHP Lover.',
     },
     {
       id: 3,
-      name: 'Sergio Gonnelli',
-      image: Image04,
+      name: 'Dominik McNeail',
+      image: Image01,
       link: '#0',
       location: '🇮🇹',
       content: 'Fitness Fanatic, Design Enthusiast, Mentor, Meetup Organizer & PHP Lover.',
     },
     {
       id: 4,
-      name: 'Jerzy Wierzy',
-      image: Image05,
-      link: '#0',
-      location: '🇪🇸',
-      content: 'Fitness Fanatic, Design Enthusiast, Mentor, Meetup Organizer & PHP Lover.',
-    },
-    {
-      id: 5,
-      name: 'Mirko Grubisic',
-      image: Image06,
-      link: '#0',
-      location: '🇩🇪',
-      content: 'Fitness Fanatic, Design Enthusiast, Mentor, Meetup Organizer & PHP Lover.',
-    },
-    {
-      id: 6,
-      name: 'Alisha Acharya',
-      image: Image07,
-      link: '#0',
-      location: '🇬🇧',
-      content: 'Fitness Fanatic, Design Enthusiast, Mentor, Meetup Organizer & PHP Lover.',
-    },
-    {
-      id: 7,
-      name: 'Brian Halligan',
-      image: Image08,
-      link: '#0',
-      location: '🇺🇸',
-      content: 'Fitness Fanatic, Design Enthusiast, Mentor, Meetup Organizer & PHP Lover.',
-    },
-    {
-      id: 8,
-      name: 'Patricia Semklo',
-      image: Image09,
-      link: '#0',
-      location: '🇮🇳',
-      content: 'Fitness Fanatic, Design Enthusiast, Mentor, Meetup Organizer & PHP Lover.',
-    },
-    {
-      id: 9,
-      name: 'Maria Martinez',
-      image: Image10,
+      name: 'Dominik McNeail',
+      image: Image01,
       link: '#0',
       location: '🇮🇹',
       content: 'Fitness Fanatic, Design Enthusiast, Mentor, Meetup Organizer & PHP Lover.',
     },
     {
-      id: 10,
-      name: 'Vedad Siljak',
-      image: Image11,
+      id: 5,
+      name: 'Dominik McNeail',
+      image: Image01,
       link: '#0',
-      location: '🇨🇦',
+      location: '🇮🇹',
       content: 'Fitness Fanatic, Design Enthusiast, Mentor, Meetup Organizer & PHP Lover.',
     },
     {
-      id: 11,
-      name: 'Dominik Lamakani',
-      image: Image12,
+      id: 6,
+      name: 'Dominik McNeail',
+      image: Image01,
       link: '#0',
-      location: '🇧🇪',
+      location: '🇮🇹',
+      content: 'Fitness Fanatic, Design Enthusiast, Mentor, Meetup Organizer & PHP Lover.',
+    },
+    {
+      id: 7,
+      name: 'Dominik McNeail',
+      image: Image01,
+      link: '#0',
+      location: '🇮🇹',
       content: 'Fitness Fanatic, Design Enthusiast, Mentor, Meetup Organizer & PHP Lover.',
     },
   ];

@@ -36,7 +36,7 @@ function DashboardCard06() {
       </header>
       {/* Chart built with Chart.js 3 */}
       {/* Change the height attribute to adjust the chart height */}
-      <DoughnutChart data={chartData} width={389} height={260} />
+      {/* <DoughnutChart data={chartData} width={389} height={260} /> */}
     </div>
   );
 }

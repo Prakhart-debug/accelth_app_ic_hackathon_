@@ -55,9 +55,12 @@ function Signup() {
                   <div>
                     <label className="block text-sm font-medium mb-1" htmlFor="role">Your Role <span className="text-rose-500">*</span></label>
                     <select id="role" className="form-select w-full">
-                      <option>Designer</option>
-                      <option>Developer</option>
-                      <option>Accountant</option>
+                      <option> UI/UX Designer</option>
+                      <option>FrontEnd Developer</option>
+                      <option>BackEnd Developer</option>
+                      <option>AI/ML</option>
+                      <option>Business Analyst</option>
+                      <option>Other</option>
                     </select>
                   </div>
                   <div>
@@ -66,12 +69,7 @@ function Signup() {
                   </div>
                 </div>
                 <div className="flex items-center justify-between mt-6">
-                  <div className="mr-1">
-                    <label className="flex items-center">
-                      <input type="checkbox" className="form-checkbox" />
-                      <span className="text-sm ml-2">Email me about product news.</span>
-                    </label>
-                  </div>
+                  
                   <Link className="btn bg-indigo-500 hover:bg-indigo-600 text-white ml-3 whitespace-nowrap" to="/">Sign Up</Link>
                 </div>
               </form>
@@ -89,7 +87,7 @@ function Signup() {
         {/* Image */}
         <div className="hidden md:block absolute top-0 bottom-0 right-0 md:w-1/2" aria-hidden="true">
           <img className="object-cover object-center w-full h-full" src={AuthImage} width="760" height="1024" alt="Authentication" />
-          <img className="absolute top-1/4 left-0 -translate-x-1/2 ml-8 hidden lg:block" src={AuthDecoration} width="218" height="224" alt="Authentication decoration" />
+         
         </div>
 
       </div>
