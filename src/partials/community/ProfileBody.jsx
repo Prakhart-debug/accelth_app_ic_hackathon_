@@ -154,7 +154,7 @@ function ProfileBody({
                       <img className="ml-1" src={Icon03} width="14" height="14" alt="Icon 03" />
                     </div>
                     <div className="truncate">
-                      <span className="text-sm font-medium text-slate-800">Acme Marketing</span>
+                      <span className="text-sm font-medium text-slate-800">Accelth Marketing</span>
                     </div>
                   </div>
                   {/* Card content */}
@@ -185,7 +185,7 @@ function ProfileBody({
                       <img className="ml-1" src={Icon02} width="14" height="14" alt="Icon 02" />
                     </div>
                     <div className="truncate">
-                      <span className="text-sm font-medium text-slate-800">Acme Product</span>
+                      <span className="text-sm font-medium text-slate-800">Accelth Product</span>
                     </div>
                   </div>
                   {/* Card content */}
@@ -338,14 +338,14 @@ function ProfileBody({
             </div>
             <div className="text-sm">
               <h3 className="font-medium text-slate-800">Email</h3>
-              <div>carolinmcneail@acme.com</div>
+              <div>carolinmcneail@Accelth.com</div>
             </div>
             <div className="text-sm">
               <h3 className="font-medium text-slate-800">Birthdate</h3>
               <div>4 April, 1987</div>
             </div>
             <div className="text-sm">
-              <h3 className="font-medium text-slate-800">Joined Acme</h3>
+              <h3 className="font-medium text-slate-800">Joined Accelth</h3>
               <div>7 April, 2017</div>
             </div>
           </aside>

@@ -1,5 +1,4 @@
 import React from 'react';
-import ChannelMenu from '../messages/ChannelMenu';
 
 import UserImage01 from '../../images/user-32-01.jpg';
 import UserImage02 from '../../images/user-32-02.jpg';

@@ -303,7 +303,7 @@ function Calendar() {
                   <li className="m-1">
                     <button className="btn-sm bg-white border-slate-200 hover:border-slate-300 text-slate-500">
                       <div className="w-1 h-3.5 bg-sky-500 shrink-0"></div>
-                      <span className="ml-1.5">Acme Inc.</span>
+                      <span className="ml-1.5">Accelth Inc.</span>
                     </button>
                   </li>
                   <li className="m-1">

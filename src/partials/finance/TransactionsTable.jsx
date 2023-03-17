@@ -51,7 +51,7 @@ function TransactionsTable({
     {
       id: '4',
       image: Image05,
-      name: 'Acme LTD UK',
+      name: 'Accelth LTD UK',
       date: '22/01/2022',
       status: 'Pending',
       amount: '+$2,179.36',

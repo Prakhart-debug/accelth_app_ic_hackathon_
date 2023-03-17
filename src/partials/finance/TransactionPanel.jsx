@@ -59,7 +59,7 @@ function TransactionPanel({
                   <img className="inline-flex w-12 h-12 rounded-full -mt-6" src={Image} width="48" height="48" alt="Transaction 04" />
                 </div>
                 <div className="text-2xl font-semibold text-emerald-500 mb-1">+$2,179.36</div>
-                <div className="text-sm font-medium text-slate-800 mb-3">Acme LTD UK</div>
+                <div className="text-sm font-medium text-slate-800 mb-3">Accelth LTD UK</div>
                 <div className="text-xs inline-flex font-medium bg-slate-100 text-slate-500 rounded-full text-center px-2.5 py-1">Pending</div>
               </div>
               {/* Divider */}
@@ -90,7 +90,7 @@ function TransactionPanel({
                 </div>
                 <div className="flex justify-between space-x-1">
                   <span className="italic">Emitter:</span>
-                  <span className="font-medium text-slate-700 text-right">Acme LTD UK</span>
+                  <span className="font-medium text-slate-700 text-right">Accelth LTD UK</span>
                 </div>
               </div>
             </div>
